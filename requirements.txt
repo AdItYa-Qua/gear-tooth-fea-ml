@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+shapely
+triangle
+scikit-fem
+scikit-learn
+pymoo
